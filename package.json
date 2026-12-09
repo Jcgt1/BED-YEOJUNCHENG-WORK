@@ -1,0 +1,19 @@
+{
+  "name": "session1-bookcat-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "expres": "^0.0.5",
+    "express": "^5.3.0",
+    "joi": "^18.3.2",
+    "mssql": "^12.7.14"
+  }
+}
